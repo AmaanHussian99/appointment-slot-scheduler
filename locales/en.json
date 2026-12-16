@@ -1,0 +1,7 @@
+{
+  "ERR_OUTLET_NOT_FOUND": "Outlet ID does not exist.",
+  "ERR_HOLIDAY": "The outlet is closed on this holiday.",
+  "ERR_OUTSIDE_HOURS": "Requested slot falls outside outlet working hours.",
+  "ERR_DOUBLE_BOOKING": "Slot conflict: this time overlaps with an existing booking or buffer window.",
+  "MSG_BOOKING_CONFIRMED": "Appointment slot successfully booked."
+}
